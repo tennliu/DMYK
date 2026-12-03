@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "allowed_hosts": [
+    "www.taipeiyongkang.com.tw"
+  ],
+  "routes": {
+    "web/w": {
+      "enabled": true,
+      "destination": "https://www.taipeiyongkang.com.tw/index.html",
+      "description": "東門永康商圈官方網站"
+    }
+  }
+}
