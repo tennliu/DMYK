@@ -29,9 +29,10 @@ jobs:
 
       - name: Prepare static website
         run: |
-          mkdir -p _site/web/w
+          mkdir -p _site/web/w _site/WEB/W
           cp index.html redirect.js routes.json .nojekyll _site/
           cp web/w/index.html _site/web/w/index.html
+          cp WEB/W/index.html _site/WEB/W/index.html
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
