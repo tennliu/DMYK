@@ -105,3 +105,13 @@ test('same-URL redirect is intercepted to avoid obvious loops',async()=>{
   const r=await simulate({config:cfg(self,true,['tennliu.github.io'])});
   assert.equal(r.redirectedTo,TARGET);
 });
+
+test('uppercase WEB/W alias shares the same trusted route and GA4 experience',async()=>{
+  const uppercaseHTML = readFileSync(new URL('../WEB/W/index.html', import.meta.url), 'utf8');
+  assert.equal(uppercaseHTML, HTML);
+  assert.match(uppercaseHTML, /data-redirect-id="web\/w"/);
+  assert.match(uppercaseHTML, /data-experience-id="dmyk_website_redirect"/);
+  const r=await simulate({locationHref:'https://tennliu.github.io/DMYK/WEB/W/'});
+  assert.equal(r.redirectedTo,TARGET);
+  assert.equal(r.events[0][2].experience_id,'dmyk_website_redirect');
+});
