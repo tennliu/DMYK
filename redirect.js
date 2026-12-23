@@ -11,7 +11,7 @@
   const scriptUrl = document.currentScript && document.currentScript.src;
   const TRANSITION_MS = 280;
   const CONFIG_TIMEOUT_MS = 3000;
-  const SAFE_FALLBACK_HOSTS = ['www.taipeiyongkang.com.tw'];
+  const SAFE_FALLBACK_HOSTS = ['www.taipeiyongkang.com.tw', 'youtube.com', 'www.youtube.com'];
 
   // A user-supplied ?to= or ?url= is intentionally never read.
   // Only checked-in routes.json may control the destination.
