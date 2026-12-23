@@ -1,13 +1,20 @@
 {
   "schema_version": 1,
   "allowed_hosts": [
-    "www.taipeiyongkang.com.tw"
+    "www.taipeiyongkang.com.tw",
+    "youtube.com",
+    "www.youtube.com"
   ],
   "routes": {
     "web/w": {
       "enabled": true,
       "destination": "https://www.taipeiyongkang.com.tw/index.html",
       "description": "東門永康商圈官方網站"
+    },
+    "yt/y": {
+      "enabled": true,
+      "destination": "https://youtube.com/@taipeiyongkang?si=ilr0FyhQNnyyKpV9",
+      "description": "東門永康商圈 YouTube 頻道"
     }
   }
 }
